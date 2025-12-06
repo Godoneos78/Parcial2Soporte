@@ -1,0 +1,5 @@
+DB/*.bak
+DB/*.bak
+.vs/
+*.user
+DB/BancoDB.bak
